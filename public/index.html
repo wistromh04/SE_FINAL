@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout Tracker</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; background:#f8f9fa; }
+    h1 { margin-bottom: 10px; }
+    form, .workouts { margin-top: 20px; }
+    input, textarea, button { padding:8px; margin:5px 0; width:100%; max-width:300px; }
+    .card { background:white; padding:12px; border-radius:6px; margin:10px 0; box-shadow:0 1px 4px rgba(0,0,0,0.1); }
+    .muted { color:gray; font-size:0.9em; }
+    button { cursor:pointer; }
+  </style>
+</head>
+<body>
+  <h1>Workout Tracker</h1>
+
+  <form id="workoutForm">
+    <input id="name" placeholder="Workout name (e.g. Push Day)" required />
+    <input id="date" type="date" required />
+    <textarea id="notes" placeholder="Notes (optional)"></textarea>
+    <button type="submit">Add Workout</button>
+  </form>
+
+  <div class="workouts" id="workouts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
